@@ -1,0 +1,20 @@
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s8:
+      link-local: []
+    enp0s9:
+      dhcp4: true
+      link-local: []
+  vlans:
+    enp0s8.10:
+      id: 10
+      link: enp0s8
+      link-local: []
+      addresses: [192.168.10.1/24]
+    enp0s8.20:
+      id: 20
+      link: enp0s8
+      link-local: []
+      addresses: [192.168.20.1/24]
